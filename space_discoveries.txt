@@ -1,0 +1,9 @@
+"ethan"
+[
+    "Orange supernova",
+    "Blue Jupiter",
+    "Green Earth",
+    "Yellow Earth",
+    "Blue Neptune",
+    "Pink galaxy"
+]
